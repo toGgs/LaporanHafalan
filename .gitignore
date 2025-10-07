@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+npm-debug.log
+
+# PHP / Composer
+vendor/
+
+# Environment files
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Sistem
+*.log
+arhapalanlama/
